@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Gilda+Display&family=Outfit:wght@100..900&family=Playwrite+AU+SA:wght@100..400&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+*{
+  font-family: "Outfit";
+}
